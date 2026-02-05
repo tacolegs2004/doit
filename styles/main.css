@@ -1,0 +1,21 @@
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+* {
+    background-color: #32ca1e;
+}
+
+#main-section {
+    font-family: 'Starborn', Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    text-wrap: inherit;
+}
