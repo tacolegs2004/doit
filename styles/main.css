@@ -10,12 +10,30 @@
     background-color: #32ca1e;
 }
 
-#main-section {
-    font-family: 'Starborn', Haettenschweiler, 'Arial Narrow Bold', sans-serif;
-    color: #ffffff;
+#main-section #header-section {
     display: flex;
     align-items: center;
     justify-content: center;
     text-align: center;
-    text-wrap: inherit;
+}
+
+#header-section {
+    font-family: 'Starborn', Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    color: #ffffff;
+    padding-top: 16px;
+}
+
+#footer-section {
+    font-family: 'Starborn', Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 440px;
+}
+
+#footer-section a {
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 32px;
 }
